@@ -41,4 +41,4 @@ Python, SQL (SQLite), Power BI, DAX
 Hyperliquid public leaderboard file, downloaded [date].
 
 ## Author
-Daniel · [LinkedIn link]
+Daniel · [https://www.linkedin.com/in/akpan-daniel-b09a1b1a1/]
