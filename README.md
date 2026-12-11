@@ -4,7 +4,7 @@
 
 An analysis of 45,667 wallets from Hyperliquid's public leaderboard, with an interactive Power BI dashboard.
 
-![Page 1](images/page1.png)
+![Page 1](images/page1.jpg)
 
 ## Key findings
 - 59.9% of wallets are net losers
@@ -27,7 +27,7 @@ Started with 47,738 wallets. Excluded 1,525 with zero trading volume and 546 who
 3. `scripts/hl_final.py`: core-wallet segmentation and summary tables
 4. `scripts/hl_curve.py`: concentration curve data
 5. `powerbi/`: dashboard and theme.
-6. Measures are in `dax/measures.md`.
+
 
 ## Dashboard
 - **The Story:** a 100-wallet dot grid built from DAX-generated SVG
